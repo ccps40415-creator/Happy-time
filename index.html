@@ -1,0 +1,247 @@
+(work.pdf)。風格能類似我上傳的圖片
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f4f1e8;
+      color: #3a2e24;
+      font-family: 'Noto Sans TC', sans-serif;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navbar */
+    header {
+      width: 100%;
+      padding: 28px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      position: absolute;
+      z-index: 10;
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 28px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 1;
+    }
+
+    /* Hero Section */
+    .hero {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.88);
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.08);
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 120px;
+      left: 60px;
+      z-index: 5;
+      color: #f7f3eb;
+    }
+
+    .hero-content h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 6rem;
+      line-height: 0.9;
+      font-weight: 400;
+      max-width: 700px;
+    }
+
+    .hero-content p {
+      margin-top: 24px;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      opacity: 0.9;
+    }
+
+    /* About */
+    .about {
+      padding: 120px 10%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      background: #efe9dc;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .about-text h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .about-text p {
+      line-height: 1.9;
+      color: #5b4d42;
+      margin-bottom: 36px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border: 1px solid #3a2e24;
+      transition: 0.3s;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      background: #3a2e24;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 0.85rem;
+      color: #8b7b6c;
+      background: #f4f1e8;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-content h1 {
+        font-size: 4rem;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 24px;
+      }
+
+      .hero-content {
+        left: 24px;
+        top: 160px;
+      }
+
+      .hero-content h1 {
+        font-size: 3rem;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">MY SPACE</div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="work.pdf" target="_blank">Works</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <!-- 你的個人照片 -->
+    <img src="me.jpg" alt="My Photo">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>
+        Breathe Life<br>
+        Into Your Space
+      </h1>
+
+      <p>
+        Minimal portfolio for modern living
+      </p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+
+    <img src="me.jpg" alt="About Me">
+
+    <div class="about-text">
+      <h2>About Me</h2>
+
+      <p>
+        你好，我是你的名字。<br><br>
+        這是一個簡約風格的個人網站，展示我的作品、設計理念與個人風格。
+        我喜歡自然、留白與溫暖色調，希望透過視覺與空間感，呈現舒服且有質感的作品。
+      </p>
+
+      <!-- 作品 PDF -->
+      <a href="work.pdf" target="_blank" class="btn">
+        VIEW MY WORK
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 My Portfolio — All Rights Reserved
+  </footer>
+
+</body>
+</html>
